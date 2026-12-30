@@ -9,6 +9,12 @@ workflows via `uses: ...@main`, plus the shared ESLint/tsconfig packages and
 the `code-standards` plugin), so a regression here lands in every consumer.
 Note the version a consumer started failing on when reporting a problem.
 
+## [1.6.2] - 2026-12-30
+
+### Fixed
+
+- `review-loop`: a run no longer starts with `No such file or directory` errors for a repo without `REVIEW.md` or `CLAUDE.md`. The skill now says to find which rule files exist before reading them.
+
 ## [1.6.1] - 2026-11-24
 
 ### Changed

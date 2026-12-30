@@ -13,8 +13,10 @@ claim, not an order. Accept it only when it holds up.
 
 ## Before round 1: collect the project's own rules
 
-Read, in this order, whatever exists: `AGENTS.md`, `CLAUDE.md`, `REVIEW.md`,
-the other `*.md` files they link, `.dev-toolkit/docs/*.md`, and `docs/`. Note
+All of these files are optional. First find which exist (Glob, not `ls` or
+`cat` on a name that may be missing), then read only those, in this order:
+`AGENTS.md`, `CLAUDE.md`, `REVIEW.md`, the other `*.md` files they link,
+`.dev-toolkit/docs/*.md`, and `docs/`. Note
 anything that bears on the diff: known issues, accepted tradeoffs, design
 decisions, "do not" rules, review rules.
 
