@@ -106,4 +106,5 @@ the limit with findings still open.
 
 End with a recommendation: run another round or not, and why in one line.
 Recommend it when the last round still had *fix* verdicts whose changes were
-not reviewed, or a user decision has since unblocked a fix.
+not reviewed, or a fix is waiting on the user's decision (run again after
+deciding).
