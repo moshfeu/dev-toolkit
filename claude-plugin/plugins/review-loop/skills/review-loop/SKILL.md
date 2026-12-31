@@ -97,3 +97,7 @@ Short, as a table: round, comment, verdict, reason or commit. Then list what
 needs the user: every *cannot verify* with what is needed to check it, every
 declined comment the user might disagree with, and any rounds that ended on
 the limit with findings still open.
+
+End with a recommendation: run another round or not, and why in one line.
+Recommend it when the last round still had *fix* verdicts whose changes were
+not reviewed, or a user decision has since unblocked a fix.

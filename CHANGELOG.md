@@ -11,6 +11,10 @@ Note the version a consumer started failing on when reporting a problem.
 
 ## [1.6.2] - 2026-12-30
 
+### Changed
+
+- `review-loop`: the final report ends with a recommendation to run another round or not, with the reason.
+
 ### Fixed
 
 - `review-loop`: a run no longer starts with `No such file or directory` errors for a repo without `REVIEW.md` or `CLAUDE.md`. The skill now says to find which rule files exist before reading them.
