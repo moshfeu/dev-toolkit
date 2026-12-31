@@ -9,6 +9,19 @@ workflows via `uses: ...@main`, plus the shared ESLint/tsconfig packages and
 the `code-standards` plugin), so a regression here lands in every consumer.
 Note the version a consumer started failing on when reporting a problem.
 
+## [1.6.2] - 2026-12-30
+
+### Changed
+
+- `review-loop`: arguments given to `/review-loop` are passed to `/code-review`, except `--fix`.
+- `review-loop`: given a PR or branch target, the skill first checks out its head branch, so fixes are committed to the code that was reviewed; a branch with no PR gets a draft one.
+- `review-loop`: for a PR from a fork or another author, the skill asks before checking it out, running anything or pushing fixes (also for a branch with others' commits and no PR), and reads the rule files from the base branch. On a no, it only reviews the diff.
+- `review-loop`: the final report ends with a recommendation to run another round or not, with the reason.
+
+### Fixed
+
+- `review-loop`: a run no longer starts with `No such file or directory` errors for a repo without `REVIEW.md` or `CLAUDE.md`. The skill now says to find which rule files exist before reading them.
+
 ## [1.6.1] - 2026-11-24
 
 ### Changed
