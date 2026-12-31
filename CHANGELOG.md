@@ -14,6 +14,7 @@ Note the version a consumer started failing on when reporting a problem.
 ### Changed
 
 - `review-loop`: arguments given to `/review-loop` are passed to `/code-review`, except `--fix`.
+- `review-loop`: given a PR or branch target, the skill first checks out its head branch, so fixes are committed to the code that was reviewed; a branch with no PR gets a draft one.
 - `review-loop`: the final report ends with a recommendation to run another round or not, with the reason.
 
 ### Fixed
