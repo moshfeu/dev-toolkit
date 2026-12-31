@@ -13,8 +13,9 @@ claim, not an order. Accept it only when it holds up.
 
 ## Before round 1: collect the project's own rules
 
-If the target is a PR or a branch, first check out its head branch, and use
-its PR (step 1 opens a draft if none) as the target for the whole loop.
+If the target is a PR or a branch, first check out its head branch,
+fast-forwarded to the remote (stop and ask if it has diverged), and use its PR
+(step 1 opens a draft if none) as the target for the whole loop.
 
 All of these files are optional. First find which exist (Glob, not `ls` or
 `cat` on a name that may be missing), then read only those, in this order:
