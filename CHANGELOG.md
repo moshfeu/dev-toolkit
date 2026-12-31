@@ -15,7 +15,7 @@ Note the version a consumer started failing on when reporting a problem.
 
 - `review-loop`: arguments given to `/review-loop` are passed to `/code-review`, except `--fix`.
 - `review-loop`: given a PR or branch target, the skill first checks out its head branch, so fixes are committed to the code that was reviewed; a branch with no PR gets a draft one.
-- `review-loop`: for a PR from a fork or another author, the skill asks before checking it out or running anything, and reads the rule files from the base branch.
+- `review-loop`: for a PR from a fork or another author, the skill asks before checking it out, running anything or pushing fixes (also for a branch with others' commits and no PR), and reads the rule files from the base branch. On a no, it only reviews the diff.
 - `review-loop`: the final report ends with a recommendation to run another round or not, with the reason.
 
 ### Fixed
