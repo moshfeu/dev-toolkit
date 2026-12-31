@@ -34,7 +34,8 @@ Both sides use them:
 1. **Review.** If the target is a PR, check out its head branch first and
    use that PR for the whole loop. Make sure the branch is pushed and a PR is open (open a draft
    PR if none). Run `/code-review --comment` on it, adding the arguments
-   `/review-loop` was given (effort level first, then the target and flags),
+   `/review-loop` was given (effort level first, then the target and flags, then the
+   focus text),
    except `--fix`: fixes happen only after triage. If `--fix` was given, say
    it was dropped. Read the comments it posted; if nothing was posted (the
    target is not a PR), triage the printed findings and report the verdicts
