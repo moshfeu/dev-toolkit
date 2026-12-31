@@ -36,7 +36,9 @@ Both sides use them:
    PR if none). Run `/code-review --comment` on it, adding the arguments
    `/review-loop` was given (effort level first, then the target and flags),
    except `--fix`: fixes happen only after triage. If `--fix` was given, say
-   it was dropped. Read the comments it posted.
+   it was dropped. Read the comments it posted; if nothing was posted (the
+   target is not a PR), triage the printed findings and report the verdicts
+   instead of replying on threads.
 2. **Triage in a fresh subagent.** You wrote the code, so you are biased
    about comments on it. Start a new subagent (a fresh one, not a fork, so it
    does not inherit your reasoning) and brief it with only what it needs:
