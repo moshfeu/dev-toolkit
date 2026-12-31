@@ -13,6 +13,7 @@ Note the version a consumer started failing on when reporting a problem.
 
 ### Changed
 
+- `review-loop`: arguments given to `/review-loop` are passed to `/code-review`, except `--fix`.
 - `review-loop`: the final report ends with a recommendation to run another round or not, with the reason.
 
 ### Fixed
