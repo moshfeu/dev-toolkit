@@ -13,6 +13,9 @@ claim, not an order. Accept it only when it holds up.
 
 ## Before round 1: collect the project's own rules
 
+If the target is a PR or a branch, first check out its head branch, and use
+its PR (step 1 opens a draft if none) as the target for the whole loop.
+
 All of these files are optional. First find which exist (Glob, not `ls` or
 `cat` on a name that may be missing), then read only those, in this order:
 `AGENTS.md`, `CLAUDE.md`, `REVIEW.md`, the other `*.md` files they link,
@@ -31,8 +34,7 @@ Both sides use them:
 
 ## Each round
 
-1. **Review.** If the target is a PR, check out its head branch first and
-   use that PR for the whole loop. Make sure the branch is pushed and a PR is open (open a draft
+1. **Review.** Make sure the branch is pushed and a PR is open (open a draft
    PR if none). Run `/code-review --comment` on it, adding the arguments
    `/review-loop` was given (effort level first, then the target and flags, then the
    focus text),
